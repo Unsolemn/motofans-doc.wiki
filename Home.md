@@ -8,7 +8,7 @@
 1. [Mount](https://cloud.google.com/compute/docs/disks/gcs-buckets) public storage bucket
 1. Run hugo-server with bash-hugo-runner
 
-In most cases there is no great reasons to use Hugo with docker cause Hugo installation procedure is quit simple. E.g. for Ubuntu just download hugo release from https://github.com/spf13/hugo/releases, then run:
+In most cases there is no great reasons to use Hugo with docker because Hugo installation procedure is quit simple. E.g. for Ubuntu just download hugo release from https://github.com/spf13/hugo/releases, then run:
 ```
 $ sudo dpkg -i /path/to/hugo/deb/file
 ``` 
