@@ -3,10 +3,10 @@
 1. [Install docker](https://docs.docker.com/engine/installation/)
 1. Add user into the docker groups
 1. Install [bash-hugo-runner](https://github.com/Unsolemn/bash-hugo-runner)
-1. Create new site with Hugo
+1. Create new site with bash-hugo-runner
 1. [Mount](https://cloud.google.com/compute/docs/disks/gcs-buckets) content storage bucket
 1. [Mount](https://cloud.google.com/compute/docs/disks/gcs-buckets) public storage bucket
-1. Run hugo-server
+1. Run hugo-server with bash-hugo-runner
 
 ###How to mount storage bucket.
 ```
