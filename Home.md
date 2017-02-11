@@ -20,7 +20,3 @@ $ fusermount -u <path/to/mount/point>
 ```
 $ gsutil -m cp -r dir gs://my-bucket
 ```
-###How to set write permissions for bucket recursively.
-```
-
-```
