@@ -1,8 +1,8 @@
 ###How to configure new Hugo static-generator instance.
 1. Create instance
-1. Install docker
+1. [Install docker](https://docs.docker.com/engine/installation/)
 1. Add user into the docker groups
-1. Install bash-hugo-runner
+1. Install [bash-hugo-runner](https://github.com/Unsolemn/bash-hugo-runner)
 1. Create new site with Hugo
 1. [Mount](https://cloud.google.com/compute/docs/disks/gcs-buckets) content storage bucket
 1. [Mount](https://cloud.google.com/compute/docs/disks/gcs-buckets) public storage bucket
