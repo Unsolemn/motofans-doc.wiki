@@ -4,11 +4,11 @@
 1. Add user into the docker groups
 1. Install bash-hugo-runner
 1. Create new site with Hugo
-1. Mount content storage bucket
-1. Mount public storage bucket
+1. [Mount](https://cloud.google.com/compute/docs/disks/gcs-buckets) content storage bucket
+1. [Mount](https://cloud.google.com/compute/docs/disks/gcs-buckets) public storage bucket
 1. Run hugo-server
 
-###How to mount storage bucket on to the instance.
+###How to mount storage bucket.
 ```
 $ gcsfuse --implicit-dirs -o rw <bucket-name> <path/to/mount/point>
 ```
@@ -16,7 +16,7 @@ $ gcsfuse --implicit-dirs -o rw <bucket-name> <path/to/mount/point>
 ```
 $ fusermount -u <path/to/mount/point>
 ```
-###How to transfer file to the bucket with gsutil.
+###How to transfer dir to the bucket recursively with gsutil.
 ```
 $ gsutil -m cp -r dir gs://my-bucket
 ```
