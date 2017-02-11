@@ -4,6 +4,7 @@
 1. Add user into the docker groups
 1. Install [bash-hugo-runner](https://github.com/Unsolemn/bash-hugo-runner)
 1. Create new site with bash-hugo-runner
+1. Clone [hugo theme](https://github.com/Unsolemn/motofans-catalog-hugo-theme) into /path/to/site/themes
 1. [Mount](https://cloud.google.com/compute/docs/disks/gcs-buckets) content storage bucket
 1. [Mount](https://cloud.google.com/compute/docs/disks/gcs-buckets) public storage bucket
 1. Run hugo-server with bash-hugo-runner
