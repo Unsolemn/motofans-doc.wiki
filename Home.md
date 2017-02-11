@@ -1,4 +1,4 @@
-###How to configure new Hugo static-generator instance.
+###How to configure new Hugo instance with docker.
 1. Create instance
 1. [Install docker](https://docs.docker.com/engine/installation/)
 1. Add user into the docker groups
