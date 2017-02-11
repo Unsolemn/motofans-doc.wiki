@@ -26,3 +26,7 @@ $ fusermount -u <path/to/mount/point>
 ```
 $ gsutil -m cp -r dir gs://my-bucket
 ```
+###How share publicy for gcs bucket recursively
+```
+$ gsutil -m acl set -R -a public-read gs://bucket
+``` 
