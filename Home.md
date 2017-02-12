@@ -14,9 +14,9 @@ In most cases there is no great reasons to use Hugo with docker, because Hugo in
 $ sudo dpkg -i /path/to/hugo/deb/file
 ``` 
 
-###How to mount storage bucket.
+###How to mount storage bucket recursively allowing access fot other (e.g. www-data).
 ```
-$ gcsfuse --implicit-dirs -o rw <bucket-name> <path/to/mount/point>
+$ gcsfuse --implicit-dirs -o allow_other <bucket-name> <path/to/mount/point>
 ```
 ###How to unmount storage bucket.
 ```
