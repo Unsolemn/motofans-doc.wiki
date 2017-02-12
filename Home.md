@@ -1,4 +1,11 @@
 ###How to configure new Hugo instance with docker.
+In most cases there is no reasons to use Hugo with docker, because Hugo installation procedure is quit simple. E.g. for Ubuntu just download hugo release from https://github.com/spf13/hugo/releases, then run:
+```
+$ sudo dpkg -i /path/to/hugo/deb/file
+``` 
+And that's all.
+But if you like you can also start Hugo project with docker:
+
 1. Create instance
 1. [Install docker](https://docs.docker.com/engine/installation/)
 1. Add user into the docker groups
@@ -9,10 +16,6 @@
 1. [Mount](https://cloud.google.com/compute/docs/disks/gcs-buckets) public storage bucket
 1. Run hugo-server with bash-hugo-runner
 
-In most cases there is no reasons to use Hugo with docker, because Hugo installation procedure is quit simple. E.g. for Ubuntu just download hugo release from https://github.com/spf13/hugo/releases, then run:
-```
-$ sudo dpkg -i /path/to/hugo/deb/file
-``` 
 
 ###How to mount storage bucket recursively allowing access fot other (e.g. www-data).
 ```
