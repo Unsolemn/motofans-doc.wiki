@@ -25,6 +25,10 @@ $ gcsfuse --implicit-dirs -o allow_other <bucket-name> <path/to/mount/point>
 ```
 $ fusermount -u <path/to/mount/point>
 ```
+or
+```
+$ umount <path/to/mount/point>
+```
 ###How to transfer dir to the bucket recursively with gsutil.
 ```
 $ gsutil -m cp -r dir gs://my-bucket
