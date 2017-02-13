@@ -17,7 +17,7 @@ But if you like you can also start Hugo project with docker:
 1. Run hugo-server with bash-hugo-runner
 
 
-###How to mount storage bucket recursively allowing access fot other (e.g. www-data).
+###How to mount storage bucket recursively allowing access to other (e.g. www-data).
 ```
 $ gcsfuse --implicit-dirs -o allow_other <bucket-name> <path/to/mount/point>
 ```
@@ -37,3 +37,7 @@ $ gsutil -m cp -r dir gs://my-bucket
 ```
 $ gsutil -m acl set -R -a public-read gs://bucket
 ``` 
+###How to start hugo server rendering for develop branch
+```
+$ hugo server -w --renderToDisk --destination public --disableLiveReload --enableGitInfo --noChmod
+```
