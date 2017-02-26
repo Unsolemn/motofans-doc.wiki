@@ -41,3 +41,7 @@ $ gsutil -m acl set -R -a public-read gs://bucket
 ```
 $ hugo server -w --renderToDisk --destination public --disableLiveReload --enableGitInfo --noChmod
 ```
+###How to run Sass in a docker container
+```
+$ docker run -it -d  --name sass-lang -v "$PWD":/usr/src/myapp -w /usr/src/myapp ruby:2.1 gem install sass tail -f > /dev/null
+```
